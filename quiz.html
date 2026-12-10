@@ -1,0 +1,102 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cat Corner | Personality Quiz</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>🐾 Cat Corner 🐾</h1>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="quiz.html">Personality Quiz</a>
+            <a href="breeds.html">Cat Breeds</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="quiz-section">
+
+            <h2>Which Cat Matches Your Personality?</h2>
+
+            <p>Answer a few questions to discover your inner cat!</p>
+
+            <form id="cat-quiz">
+
+                <h3>1. What's your ideal way to spend a day?</h3>
+
+                <label>
+                    <input type="radio" name="q1" value="sleepy" required>
+                    Relaxing at home and taking naps.
+                </label>
+
+                <label>
+                    <input type="radio" name="q1" value="curious">
+                    Exploring somewhere new.
+                </label>
+
+                <label>
+                    <input type="radio" name="q1" value="social">
+                    Spending time with friends.
+                </label>
+
+
+                <h3>2. How would your friends describe you?</h3>
+
+                <label>
+                    <input type="radio" name="q2" value="sleepy" required>
+                    Calm and laid-back.
+                </label>
+
+                <label>
+                    <input type="radio" name="q2" value="curious">
+                    Curious and adventurous.
+                </label>
+
+                <label>
+                    <input type="radio" name="q2" value="social">
+                    Friendly and outgoing.
+                </label>
+
+
+                <h3>3. Pick your favorite activity.</h3>
+
+                <label>
+                    <input type="radio" name="q3" value="sleepy" required>
+                    Watching movies or relaxing.
+                </label>
+
+                <label>
+                    <input type="radio" name="q3" value="curious">
+                    Trying a new hobby.
+                </label>
+
+                <label>
+                    <input type="radio" name="q3" value="social">
+                    Hanging out with people.
+                </label>
+
+                <button type="submit">Discover My Cat Personality!</button>
+
+            </form>
+
+            <div id="quiz-result"></div>
+
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Cat Corner. All rights reserved.</p>
+    </footer>
+
+    <script src="js/quiz.js"></script>
+
+</body>
+</html>
